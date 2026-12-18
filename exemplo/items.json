@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Compressor C-2",
+      "vibration_mm_s": 9.8,
+      "temperature_c": 96,
+      "trend_mm_s_month": 2.4
+    },
+    {
+      "name": "Cooling fan F-7",
+      "vibration_mm_s": 6.1,
+      "temperature_c": 71,
+      "trend_mm_s_month": 1.2
+    },
+    {
+      "name": "Lathe spindle",
+      "vibration_mm_s": 4.3,
+      "temperature_c": 63,
+      "trend_mm_s_month": 0.6
+    },
+    {
+      "name": "Conveyor drive",
+      "vibration_mm_s": 7.7,
+      "temperature_c": 84,
+      "trend_mm_s_month": 1.8
+    },
+    {
+      "name": "Pump P-11",
+      "vibration_mm_s": 5.2,
+      "temperature_c": 77,
+      "trend_mm_s_month": 0.9
+    },
+    {
+      "name": "Gearbox G-3",
+      "vibration_mm_s": 11.2,
+      "temperature_c": 108,
+      "trend_mm_s_month": 2.9
+    }
+  ]
+}
